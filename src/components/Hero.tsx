@@ -1,11 +1,61 @@
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { ArrowRight, Play, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 export const Hero = () => {
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
-      {/* Animated background elements */}
+    <section
+      id="home"
+      className="min-h-screen flex flex-col items-center justify-center relative overflow-hidden pt-32"
+    >
+      {/* 🔹 Running Banner (Below Navbar) - full-width, small, slow loop marquee */}
+      <div className="absolute top-20 left-0 w-full z-20 pointer-events-none">
+        <a
+          href="https://forms.gle/wx6JA6CZ477dTmzS6"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Register for final year projects"
+          className="block pointer-events-auto w-full"
+        >
+          <div className="w-full overflow-hidden bg-gradient-to-r from-indigo-600 via-cyan-500 to-emerald-500 text-white shadow-md ring-1 ring-white/10 px-6 py-2">
+            {/* marquee content - duplicated for smooth loop */}
+            <motion.div
+              className="inline-flex items-center whitespace-nowrap"
+              style={{ gap: 24 }}
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{ repeat: Infinity, duration: 22, ease: "linear" }}
+            >
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">🚀</span>
+                Providing Final Year Projects — Click to Register!
+              </span>
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">🎓</span>
+                Comprehensive Training • Real Projects • Placement Support
+              </span>
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">💡</span>
+                Build, Learn, and Launch with ZenSol — Join Now
+              </span>
+
+              {/* duplicated copies for continuous loop */}
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">🚀</span>
+                Providing Final Year Projects — Click to Register!
+              </span>
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">🎓</span>
+                Comprehensive Training • Real Projects • Placement Support
+              </span>
+              <span className="font-semibold text-sm md:text-base flex items-center">
+                <span className="mr-2">💡</span>
+                Build, Learn, and Launch with ZenSol — Join Now
+              </span>
+            </motion.div>
+          </div>
+        </a>
+      </div>
+
+      {/* 🌌 Animated Background Elements */}
       <div className="absolute inset-0">
         {[...Array(20)].map((_, i) => (
           <motion.div
@@ -29,7 +79,8 @@ export const Hero = () => {
         ))}
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      {/* 🌟 Hero Content */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 mt-10">
         <motion.div
           className="space-y-8"
           initial={{ opacity: 0, y: 50 }}
@@ -68,24 +119,12 @@ export const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
-            Empowering businesses with cutting-edge technology solutions and comprehensive training programs. 
-            Transform your digital journey with our expertise.
+            Empowering businesses with cutting-edge technology solutions and
+            comprehensive training programs. Transform your digital journey with
+            our expertise.
           </motion.p>
-
-
-          {/* CTA Buttons */}
-          <motion.div
-            className="flex flex-col sm:flex-row gap-4 justify-center"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.6 }}
-          >
-       
-          </motion.div>
         </motion.div>
       </div>
-
-
     </section>
   );
 };
