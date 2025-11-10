@@ -2,13 +2,15 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Linkedin, Twitter, Github, Mail } from "lucide-react";
+import Profile2 from "./Profile2.png";
+import { AspectRatio } from "@/components/ui/aspect-ratio";
 
 export const TeamSection = () => {
   const team = [
     {
       name: "Karthik P",
       role: "Founder & CEO",
-      image: "/images/team/karthik.jpg",
+      image: Profile2,
       bio: "Visionary leader with 10+ years in software development and education.",
       skills: ["Leadership", "Strategy", "Full Stack Development"],
       social: {
@@ -114,13 +116,15 @@ export const TeamSection = () => {
               whileHover={{ y: -10 }}
             >
               <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group">
-                <div className="relative overflow-hidden">
-                  <img 
-                    src={member.image} 
-                    alt={member.name}
-                    className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="relative">
+                  <AspectRatio ratio={4/3}>
+                    <img 
+                      src={member.image} 
+                      alt={member.name}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                    />
+                  </AspectRatio>
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   <div className="absolute bottom-4 left-4 right-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 opacity-0 group-hover:opacity-100">
                     <div className="flex space-x-3">
                       {member.social.linkedin && (
