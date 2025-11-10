@@ -31,39 +31,6 @@ export const TeamSection = () => {
       }
     },
     {
-      name: "Anu S",
-      role: "Lead Developer",
-      image: "/images/team/anu.jpg",
-      bio: "Full-stack developer specializing in modern web technologies and cloud solutions.",
-      skills: ["React", "Node.js", "Cloud Architecture"],
-      social: {
-        linkedin: "#",
-        email: "rajesh@zensol.in"
-      }
-    },
-    {
-      name: "Kavibarathi S",
-      role: "Developer & Instractor",
-      image: "/images/team/kavibarathi.jpg",
-      bio: "Full-stack developer specializing in modern web technologies and cloud solutions.",
-      skills: ["React", "Database", "Python"],
-      social: {
-        linkedin: "#",
-        email: "rajesh@zensol.in"
-      }
-    },
-    {
-      name: "Pranesh",
-      role: "Backend-Developer",
-      image: "/images/team/pranesh.jpg",
-      bio: "Full-stack developer specializing in modern web technologies & Cyber Securitys.",
-      skills: ["React.Native", "Database", "Python"],
-      social: {
-        linkedin: "#",
-        email: "rajesh@zensol.in"
-      }
-    },
-    {
       name: "Adithyaa G",
       role: "Graphics Designer",
       image: "/images/team/adithyaa.jpg",
@@ -76,6 +43,18 @@ export const TeamSection = () => {
     },
     {
       name: "Gopikrishnan S",
+      role: "Developer",
+      image: "/images/team/adithyaa.jpg",
+      bio: "Creative designer focused on user experience and innovative design solutions.",
+      skills: ["UI/UX Design","Photoshop", "Figma",],
+      social: {
+        linkedin: "https://www.linkedin.com/in/gopikrishnan-s-9124a7290",
+        email: "gopisugukrishnan@gmail.com"
+      }
+    }
+    ,
+    {
+      name: "Nishanth Kumar N",
       role: "Graphics Designer",
       image: "/images/team/adithyaa.jpg",
       bio: "Creative designer focused on user experience and innovative design solutions.",
